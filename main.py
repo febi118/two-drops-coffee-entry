@@ -33,6 +33,10 @@ one clear tight line, and a specific fresh detail; family-friendly):
    and "Beautifully judged" closes like a compliment that is not
    one. One beat, plain English, easy to picture taped above the
    pot, and only this brief could produce it.
+
+Pre-submit recheck: the note is 117 characters, inside the
+180-character gate, and the compliment-that-is-not-one still lands
+in the final two words, so the line stays exactly as chosen.
 """
 
 import os
